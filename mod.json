@@ -1,0 +1,16 @@
+{
+    "geode": "6.0.0",
+    "gd": { "android": "2.2091", "win": "2.2091" },
+    "id": "pan.modo-sufrimiento",
+    "name": "Modo Sufrimiento",
+    "version": "v1.0.0",
+    "developer": "Pan",
+    "description": "Efectos random que arruinan tu partida.",
+    "settings": {
+        "intervalo": { "name": "Segundos entre efectos", "type": "int", "default": 15, "min": 3, "max": 120 },
+        "visuales": { "name": "Efectos visuales", "type": "bool", "default": true },
+        "audio": { "name": "Efectos de audio", "type": "bool", "default": true },
+        "lag": { "name": "Lag (10 FPS)", "type": "bool", "default": true },
+        "velocidad": { "name": "Cambios de velocidad", "type": "bool", "default": true }
+    }
+}
