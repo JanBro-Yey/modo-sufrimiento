@@ -194,8 +194,8 @@ class $modify(SufrirPlayLayer, PlayLayer) {
         Sufrimiento* nodo = nullptr;
     };
 
-    bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
-        if (!PlayLayer::init(level, useReplay, dontCreateObjects)) return false;
+    bool init(GJGameLevel* level, bool dontCreateObjects) {
+        if (!PlayLayer::init(level, dontCreateObjects)) return false;
         if (Mod::get()->getSavedValue<bool>("activo", false)) {
             m_fields->nodo = Sufrimiento::create(this);
             this->addChild(m_fields->nodo, 1000);
